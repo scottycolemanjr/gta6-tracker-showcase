@@ -11,8 +11,8 @@ This repo holds screenshots only. The app is private.
 
 ## Map
 
-![Map view](images/map.jpg)
+![Map view](images/map.svg)
 
 ## Collectibles
 
-![Collectibles view](images/collectibles.jpg)
+![Collectibles view](images/collectibles.svg)
